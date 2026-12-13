@@ -16,19 +16,12 @@
   <img src="https://komarev.com/ghpvc/?username=posi946&color=14532D&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
-<!-- ══ whoami ══ -->
-## // whoami
-
-<img src="assets/neofetch.svg?v=2" width="100%" alt="Terminal-style profile card: ASCII art beside system info - macOS, Software Engineering student at Babcock University, CCNA certified, JavaScript, Java, Python" />
-
-I'm early in this, and I'd rather show the work than describe it. Everything here is something I actually built and can explain: small tools, coursework pushed past the brief, and one project shipped end to end. The commits are the résumé.
-
 <!-- ══ featured ══ -->
 ## // featured
 
-**[ScamShield](https://posi946.github.io/scamshield/)** · [source](https://github.com/posi946/scamshield)
+**[Quantum Computing 2026](https://github.com/posi946/quantum-computing-2026)** · [read the report](https://github.com/posi946/quantum-computing-2026/blob/main/report/Quantum_Computing_2026.pdf) · [run the deck](https://github.com/posi946/quantum-computing-2026#run-the-live-deck)
 
-A free, private scam-message checker. Paste a suspicious text, email, or DM and it names the warning signs, scores the risk from 0 to 100, and says what to do next. Plain HTML, CSS, and JavaScript — no account, no server, no analytics, nothing you paste leaves the tab. Installable and works offline.
+A 117-page research report and a 22-slide live deck on what quantum computing can actually do, how to integrate it into real projects, and what the incoming market is worth. Every claim is graded — demonstrated, claimed, projected, or contested — and the whole thing is reproducible from the HTML/CSS, the chart generator and the PDF pipeline in the repository. Six parts, 36 chapters, 50 cited sources.
 
 <!-- ══ stack ══ -->
 ## // tech_stack
